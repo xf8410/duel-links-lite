@@ -12,7 +12,7 @@ import java.net.URL
 private data class ApiResponse(val data: List<ApiFullCard> = emptyList())
 
 @Serializable
-private data class ApiImage(val image_url: String = "")
+data class ApiImage(val image_url: String = "")
 
 @Serializable
 data class ApiFullCard(

@@ -18,12 +18,7 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install SDK packages
-        run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
-
+      # 旧 SDK 安装步骤已失效（tools 包下线）；ubuntu runner 预装 Android SDK，AGP 按 ANDROID_HOME 使用。
       - name: Install Gradle
         run: |
           curl -sL https://services.gradle.org/distributions/gradle-8.5-bin.zip -o gradle.zip
